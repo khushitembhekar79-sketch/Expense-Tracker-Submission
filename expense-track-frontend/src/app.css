@@ -1,0 +1,120 @@
+/* client/src/App.css */
+
+:root {
+  --primary-color: #007bff;
+  --bg-color: #f4f7f6;
+  --card-bg: #ffffff;
+  --text-color: #333;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.content-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+section {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Form Styling --- */
+.expense-form input, .expense-form select, .expense-form button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box; 
+}
+
+.expense-form button {
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+/* --- List Styling --- */
+.expense-list {
+  list-style: none;
+  padding: 0;
+}
+
+.expense-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.category-tag {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+  min-width: 70px;
+  text-align: center;
+}
+
+/* Category specific colors */
+.Food { background-color: #FF6384; }
+.Travel { background-color: #36A2EB; }
+.Shopping { background-color: #FFCE56; }
+.Housing { background-color: #3cb371;}
+.Utilities { background-color: #8a2be2;}
+.Healthcare { background-color: #dc143c;}
+.Entertainment { background-color: #00ced1;}
+.Savings { background-color: #32cd32;}
+.Income { background-color: #008000;}
+.Miscellaneous { background-color: #a9a9a9;}
+.other { background-color: #4BC0C0; }
+
+.description {
+  flex-grow: 1;
+  margin-left: 10px;
+}
+
+.amount {
+  font-weight: bold;
+  color: #28a745; 
+}
+
+/* --- Chart Layout --- */
+.chart-section {
+  grid-column: 1 / span 2; 
+}
+
+.chart-wrapper {
+  height: 300px; 
+  max-width: 500px;
+  margin: 0 auto;
+}
